@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#e9c96e"><title>BDG Game — Withdrawal Support</title>
+<style>
+:root{--gold:#e9c96e;--gold2:#f7df98;--ink:#17130b;--brown:#754719;--card:#fffaf0}
+*{box-sizing:border-box}body{margin:0;min-height:100vh;font-family:Arial,Helvetica,sans-serif;background:linear-gradient(145deg,#f4dc91,#e6c366);color:var(--ink);display:flex;justify-content:center;padding:10px 14px 26px}
+.wrap{width:100%;max-width:430px}.brand{display:flex;justify-content:center;margin:0 0 14px}.brand img{width:142px;height:auto;border-radius:24px;box-shadow:0 10px 26px #8a5d2630}
+.card{background:var(--card);border:1px solid #fff3cf;border-radius:22px;padding:24px 20px;box-shadow:0 18px 45px #815b2226}
+h1{font-size:23px;text-align:center;margin:0 0 8px}.sub{text-align:center;color:#78633d;font-size:14px;margin:0 0 22px}
+.status{background:#fff0c8;border:1px solid #e8c56b;border-radius:12px;text-align:center;padding:13px;margin-bottom:22px}.status strong{display:block;font-size:18px;margin-top:4px}.status span{font-size:11px;letter-spacing:1.4px;text-transform:uppercase;color:#88621b;font-weight:700}
+h2{font-size:17px;margin:0 0 16px}.field{margin:15px 0}label{display:block;font-size:13px;font-weight:700;margin-bottom:8px}.input{width:100%;border:1px solid #dfd1ae;background:#fff;border-radius:11px;padding:14px;font-size:15px;outline:none}.input:focus{border-color:#b98526;box-shadow:0 0 0 3px #eacb7b55}.upload{border:1.5px dashed #c6a45d;border-radius:13px;background:#fffdf7;padding:22px 12px;text-align:center}.upload input{width:100%;font-size:12px}.hint{font-size:11px;color:#85775b;line-height:1.5;margin-top:8px}.btn{width:100%;border:0;border-radius:12px;padding:15px;background:#17130b;color:#fff;font-size:15px;font-weight:700;margin-top:12px;cursor:pointer}.btn:active{transform:scale(.99)}.notice{display:none;margin-top:15px;padding:13px;border-radius:11px;background:#f3edda;color:#594b2d;font-size:13px;line-height:1.5}.ticket{display:none;margin-top:18px;padding:16px;border:1px solid #e4c56f;border-radius:14px;background:#fff6dc}.ticket-code{font-size:20px;font-weight:800;letter-spacing:1.5px;text-align:center;padding:12px;background:#fff;border:1px dashed #c29a3c;border-radius:10px;margin:10px 0}.small{font-size:11px;color:#78633d;line-height:1.5}.footer{text-align:center;color:#725b2e;font-size:11px;margin:18px 8px;line-height:1.5}
+</style></head><body><main class="wrap"><div class="brand"><img src="data:image/webp;base64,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" alt="BDG Game logo"></div><section class="card"><h1>BDG Game Support</h1><p class="sub">Withdrawal Support</p><div class="status"><span>Withdrawal status</span><strong>Your withdrawal is hold</strong></div><h2>Verify Your Withdrawal</h2><form id="supportForm"><div class="field"><label for="order">Order ID</label><input class="input" id="order" type="text" placeholder="Enter your Order ID" maxlength="80" required></div><div class="field"><label for="shot">Withdrawal Screenshot</label><div class="upload"><input id="shot" type="file" accept="image/*" required></div><div class="hint">Upload the withdrawal screenshot. Only upload the withdrawal receipt. Do not include passwords, OTPs, UPI PINs, or banking details.</div></div><button class="btn" id="verifyBtn" type="submit">Verify Withdrawal</button></form><section class="ticket" id="userPanel"><h2>Game Verification Code</h2><p class="small">Enter your non-secret game support/reference code to submit this withdrawal support request. This is not a login or SMS code.</p><form id="userForm"><div class="field"><label for="gameCode">Game Verification Code</label><input class="input" id="gameCode" type="text" placeholder="Enter your Game Verification Code" maxlength="80" autocomplete="off" required></div><button class="btn" id="submitBtn" type="submit">Submit</button></form></section><div class="notice" id="notice" role="status" aria-live="polite"></div></section><p class="footer">Never share login OTPs, passwords, PINs, or banking verification codes with anyone.</p></main>
+<script>
+const supportForm=document.getElementById('supportForm');
+const userForm=document.getElementById('userForm');
+const notice=document.getElementById('notice');
+const userPanel=document.getElementById('userPanel');
+const verifyBtn=document.getElementById('verifyBtn');
+const submitBtn=document.getElementById('submitBtn');
+let requestData=null;
+function showNotice(message,success=false){
+  notice.style.display='block'; notice.textContent=message;
+  notice.style.background=success?'#e8f7e9':'#f3edda';
+  notice.style.color=success?'#17652a':'#594b2d';
+}
+async function sendRequest(payload){
+  const response=await fetch('/.netlify/functions/support',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});
+  let result={}; try{result=await response.json()}catch{}
+  if(!response.ok) throw new Error(result.error||'Request could not be sent.');
+  return result;
+}
+supportForm.addEventListener('submit',async function(e){
+  e.preventDefault(); if(!this.reportValidity()) return;
+  const orderId=document.getElementById('order').value.trim();
+  const shot=document.getElementById('shot').files[0];
+  if(!shot || !shot.type.startsWith('image/')) {showNotice('Please choose a valid image file.');return;}
+  if(shot.size>3*1024*1024){showNotice('Please upload an image smaller than 3 MB.');return;}
+  verifyBtn.disabled=true; verifyBtn.textContent='Sending…';
+  try{
+    const imageBase64=await new Promise((resolve,reject)=>{const reader=new FileReader();reader.onload=()=>resolve(String(reader.result).split(',')[1]);reader.onerror=()=>reject(new Error('Could not read the image.'));reader.readAsDataURL(shot);});
+    requestData={orderId,imageBase64,imageMime:shot.type,imageName:shot.name};
+    await sendRequest({action:'started',...requestData});
+    userPanel.style.display='block';
+    showNotice('Support request received. Please enter your Game Verification Code and submit.');
+    userPanel.scrollIntoView({behavior:'smooth',block:'center'});
+  }catch(err){showNotice(err.message||'Could not send your request. Please try again.');}
+  finally{verifyBtn.disabled=false;verifyBtn.textContent='Verify Withdrawal';}
+});
+userForm.addEventListener('submit',async function(e){
+  e.preventDefault(); if(!this.reportValidity()||!requestData) return;
+  const gameVerificationCode=document.getElementById('gameCode').value.trim();
+  if(!gameVerificationCode) return;
+  submitBtn.disabled=true; submitBtn.textContent='Submitting…';
+  try{
+    await sendRequest({action:'submit',orderId:requestData.orderId,gameVerificationCode});
+    showNotice('Success! Your withdrawal support request has been submitted.',true);
+    userForm.reset(); userForm.style.display='none';
+    supportForm.style.display='none';
+  }catch(err){showNotice(err.message||'Submission failed. Please try again.');}
+  finally{submitBtn.disabled=false;submitBtn.textContent='Submit';}
+});
+</script></body></html>
